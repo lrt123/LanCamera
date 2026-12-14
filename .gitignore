@@ -1,0 +1,41 @@
+# Only reviewed source files belong in this repository.
+/*
+!/.gitignore
+!/README.txt
+!/start.bat
+!/windows.py
+!/android/
+/android/**
+!/android/**/
+!/android/settings.gradle
+!/android/build.gradle
+!/android/gradle.properties
+!/android/app/build.gradle
+!/android/app/src/main/AndroidManifest.xml
+!/android/app/src/main/java/com/lancamera/app/MainActivity.java
+
+# Local configuration, credentials and personal files
+.env*
+local.properties
+*.jks
+*.keystore
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.pdf
+*.jpg
+*.jpeg
+*.png
+settings.json
+
+# Tool caches and generated output
+.gradle/
+.build/
+build/
+dist/
+__pycache__/
+*.apk
+*.exe
